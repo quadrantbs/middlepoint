@@ -1,13 +1,17 @@
-# middlepoint
-https://quadrantbs.github.io/middlepoint/
+# Middle Point
 
+An early map experiment for finding a meeting point from two or more locations.
 
-Here's a user guide for the web page:
+**[Open the original map](https://quadrantbs.github.io/middlepoint/)** · [Current Find Middle Point app](https://find-middle-point.vercel.app/)
 
-1. Enter the addresses by clicking on the map of the locations you want to find the middle point of.
-2. Once you have entered the addresses, click the "Find Middle Point" button to calculate the middle point between the two locations.
-3. The map will display the middle point. You can click "Open in Google Maps" to open it in gmaps for further exploration of the middle point.
-5. If you want to reset the input boxes and the map, click the "Reset" button.
-6. The list of locations you have entered will be displayed below the input boxes.
+## Try it
 
-That's it! Enjoy using the web page to find the middle point between two or more locations.
+1. Click the map to add locations. The list below the controls shows the selected points.
+2. Select **Find Middle Point** to center the map on their average coordinates.
+3. Select **Open in Google Maps** to explore the result, or **Reset** to start over.
+
+## Implementation
+
+[script.js](script.js) averages the pin latitudes and longitudes separately. This works best for nearby points. The [newer implementation](https://github.com/quadrantbs/find-middle-point) uses a spherical midpoint and compares distances to nearby venues.
+
+Open [index.html](index.html) in a browser with internet access. The page uses OpenLayers and requests address labels from Nominatim. Use public landmarks when testing.
